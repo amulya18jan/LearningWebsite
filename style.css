@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+}
+.outerflex{
+    background-color: #1F2937;
+}
+.header{
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    align-content: space-between;
+    gap: 50%
+}
+.logo{
+    font-size: 40px;
+    color: white;
+}
+.links{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.heading{
+    
+    
+}
+.hero{
+    
+    padding-left: 18%;
+    width: 20%;
+}
+h1{
+    color:aqua;
+}
+p{
+    color:lightblue
+}
