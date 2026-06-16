@@ -3,6 +3,7 @@ body{
 }
 .outerflex{
     background-color: #1F2937;
+    padding-bottom: 7%;
 }
 .header{
     background-color: #1F2937;
@@ -24,18 +25,49 @@ a{
     text-decoration: none;
     color: white;
 }
-.heading{
+.btn{
+    background-color: #3B82F6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
     
     
 }
 .hero{
-    
-    padding-left: 18%;
-    width: 20%;
+    display: flex;          /* Enable flexbox */
+    flex-direction: row;    /* Children go left → right */
+    align-items: center;    /* Vertically center them */
+    padding: 5% 10%;
+    padding-left: 10%;        /* Even padding on both sides */
+    gap: 40px;              /* Space between text and image */
+    width: auto;  
 }
-h1{
-    color:aqua;
+/* .content{
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+} */
+h1 {
+    color: white;           /* Change from aqua → white */
+    font-size: 2.5rem;
 }
 p{
     color:lightblue
 }
+.image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;           /* Keep aspect ratio */
+    border-radius: 8px;
+}
+
+.hero-text {
+    flex: 1;                /* Take up remaining space */
+}
+
+.image {
+    flex: 1;                /* Equal space as text */
+}
+
