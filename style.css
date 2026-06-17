@@ -7,10 +7,11 @@ body {
     font-family: sans-serif;
 }
 
+/* ── HEADER ── */
 .header {
     background-color: #1F2937;
     display: flex;
-    justify-content: space-between; 
+    justify-content: space-between;  /* Logo left, nav right */
     align-items: center;
     padding: 16px 40px;
 }
@@ -35,6 +36,7 @@ a {
     font-size: 14px;
 }
 
+/* ── HERO ── */
 .outerflex {
     background-color: #1F2937;
     padding-bottom: 60px;
@@ -45,7 +47,7 @@ a {
     flex-direction: row;
     align-items: center;
     padding: 60px 80px;
-    gap: 43%;
+    gap: 60px;
 }
 
 .hero-text {
@@ -76,6 +78,7 @@ h1 {
     display: block;
 }
 
+/* ── BUTTON ── */
 .btn {
     background-color: #3B82F6;
     color: white;
@@ -91,6 +94,7 @@ h1 {
     border: 2px solid white;
 }
 
+/* ── INFO CARDS SECTION ── */
 .info-section {
     background-color: white;
     padding: 60px 80px;
@@ -112,21 +116,62 @@ h1 {
 
 .card {
     display: flex;
-    align-items: flex-end;
-    gap: 20px;
-} */
-h1 {
-    color: white;           /* Change from aqua → white */
-    font-size: 2.5rem;
+    flex-direction: column;
+    align-items: center;
+    width: 140px;
 }
-p{
-    color:lightblue
+
+.card-img {
+    width: 120px;
+    height: 120px;
+    border: 2px solid #3B82F6;
+    border-radius: 12px;
+    margin-bottom: 12px;
 }
-.image img {
-    width: 100%;
-    max-width: 400px;
-    height: auto;           /* Keep aspect ratio */
-    border-radius: 8px;
+
+.card p {
+    color: #6B7280;
+    font-size: 0.8rem;
+    text-align: center;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* ── QUOTE SECTION ── */
+.quote-section {
+    background-color: #E5E7EB;
+    padding: 60px 80px;
+    text-align: center;
+}
+
+blockquote {
+    margin: 0 auto;
+    max-width: 620px;
+}
+
+.quote-text {
+    font-style: italic;
+    color: #374151;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+cite {
+    display: block;
+    text-align: right;
+    color: #374151;
+    font-style: normal;
+    font-size: 0.95rem;
+}
+
+/* ── CALL TO ACTION ── */
+.cta-section {
+    background-color: #3B82F6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 80px;
 }
 
 .cta-text h3 {
@@ -141,6 +186,7 @@ p{
     font-size: 0.9rem;
 }
 
+/* ── FOOTER ── */
 footer {
     background-color: #1F2937;
     text-align: center;
